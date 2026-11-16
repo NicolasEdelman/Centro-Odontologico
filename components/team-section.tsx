@@ -14,9 +14,9 @@ export default function TeamSection() {
 
   const teamMembers = [
     {
-      name: "Dra. Florencia Fernandez",
+      name: "Dra. Andreina Pallas",
       role: "Odontóloga general",
-      image: "/images/Staff/EquipoMarron/FlorenciaFernandez.png",
+      image: "/images/Staff/EquipoMarron/AndreinaPallas.png",
     },
     {
       name: "Belén Borba",
@@ -48,11 +48,6 @@ export default function TeamSection() {
       name: "Silvia Acosta",
       role: "Asistente de limpieza",
       image: "/images/Staff/EquipoMarron/SilviaAcosta.png",
-    },
-    {
-      name: "Andrea Salerno",
-      role: "Asistente de Mantenimiento Clínico y Servicios Generales",
-      image: "/images/Staff/EquipoMarron/AndreaSalerno.png",
     },
   ];
 
@@ -140,7 +135,7 @@ export default function TeamSection() {
             variants={container}
             initial="hidden"
             animate="visible"
-            className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-7"
+            className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6"
           >
             {teamMembers.map((member, index) => (
               <TeamCard key={index} {...member} />
