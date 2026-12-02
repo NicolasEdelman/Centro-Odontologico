@@ -35,7 +35,7 @@ export default function Hero() {
                 Dra. Fabiana Zelpo
               </h1>
               <p className="text-md md:text-xl text-white font-bold mb-4">
-                Especialista en Armonización Orofacial (c). <br />
+                Especialista en Armonización Orofacial. <br />
                 Ortodoncia y Ortopedia. <br />
               </p>
               <p className="text-md md:text-xl text-white/90 mb-8 italic">
